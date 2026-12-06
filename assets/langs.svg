@@ -3,34 +3,34 @@
   <rect width="495" height="46" rx="12" fill="#FFF3EF"/>
   <rect y="34" width="495" height="12" fill="#FFF3EF"/>
   <text x="20" y="30" font-family="Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#FF5722">💻 Most Used Languages</text>
-  <rect x="20.0" y="58" width="108.2" height="12" fill="#4F5D95" rx="2"/><rect x="128.2" y="58" width="96.7" height="12" fill="#f7523f" rx="2"/><rect x="224.9" y="58" width="91.8" height="12" fill="#3178c6" rx="2"/><rect x="316.7" y="58" width="53.9" height="12" fill="#00B4AB" rx="2"/><rect x="370.6" y="58" width="39.5" height="12" fill="#f1e05a" rx="2"/><rect x="410.1" y="58" width="35.1" height="12" fill="#e34c26" rx="2"/><rect x="445.2" y="58" width="29.8" height="12" fill="#3572A5" rx="2"/>
+  <rect x="20.0" y="58" width="109.5" height="12" fill="#4F5D95" rx="2"/><rect x="129.5" y="58" width="97.8" height="12" fill="#f7523f" rx="2"/><rect x="227.3" y="58" width="92.8" height="12" fill="#3178c6" rx="2"/><rect x="320.2" y="58" width="54.5" height="12" fill="#00B4AB" rx="2"/><rect x="374.7" y="58" width="35.5" height="12" fill="#e34c26" rx="2"/><rect x="410.2" y="58" width="34.7" height="12" fill="#f1e05a" rx="2"/><rect x="444.9" y="58" width="30.1" height="12" fill="#3572A5" rx="2"/>
   
   <circle cx="30" cy="98" r="6" fill="#4F5D95"/>
   <text x="46" y="103" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">PHP</text>
-  <text x="475" y="103" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">23.8%</text>
-  <rect x="46" y="108" width="95" height="4" fill="#4F5D95" rx="2" opacity="0.35"/>
+  <text x="475" y="103" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">24.1%</text>
+  <rect x="46" y="108" width="96" height="4" fill="#4F5D95" rx="2" opacity="0.35"/>
   <circle cx="30" cy="134" r="6" fill="#f7523f"/>
   <text x="46" y="139" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">Blade</text>
-  <text x="475" y="139" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">21.3%</text>
-  <rect x="46" y="144" width="85" height="4" fill="#f7523f" rx="2" opacity="0.35"/>
+  <text x="475" y="139" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">21.5%</text>
+  <rect x="46" y="144" width="86" height="4" fill="#f7523f" rx="2" opacity="0.35"/>
   <circle cx="30" cy="170" r="6" fill="#3178c6"/>
   <text x="46" y="175" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">TypeScript</text>
-  <text x="475" y="175" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">20.2%</text>
-  <rect x="46" y="180" width="80" height="4" fill="#3178c6" rx="2" opacity="0.35"/>
+  <text x="475" y="175" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">20.4%</text>
+  <rect x="46" y="180" width="81" height="4" fill="#3178c6" rx="2" opacity="0.35"/>
   <circle cx="30" cy="206" r="6" fill="#00B4AB"/>
   <text x="46" y="211" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">Dart</text>
-  <text x="475" y="211" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">11.8%</text>
+  <text x="475" y="211" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">12.0%</text>
   <rect x="46" y="216" width="47" height="4" fill="#00B4AB" rx="2" opacity="0.35"/>
-  <circle cx="30" cy="242" r="6" fill="#f1e05a"/>
-  <text x="46" y="247" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">JavaScript</text>
-  <text x="475" y="247" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">8.7%</text>
-  <rect x="46" y="252" width="34" height="4" fill="#f1e05a" rx="2" opacity="0.35"/>
-  <circle cx="30" cy="278" r="6" fill="#e34c26"/>
-  <text x="46" y="283" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">HTML</text>
-  <text x="475" y="283" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">7.7%</text>
-  <rect x="46" y="288" width="30" height="4" fill="#e34c26" rx="2" opacity="0.35"/>
+  <circle cx="30" cy="242" r="6" fill="#e34c26"/>
+  <text x="46" y="247" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">HTML</text>
+  <text x="475" y="247" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">7.8%</text>
+  <rect x="46" y="252" width="31" height="4" fill="#e34c26" rx="2" opacity="0.35"/>
+  <circle cx="30" cy="278" r="6" fill="#f1e05a"/>
+  <text x="46" y="283" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">JavaScript</text>
+  <text x="475" y="283" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">7.6%</text>
+  <rect x="46" y="288" width="30" height="4" fill="#f1e05a" rx="2" opacity="0.35"/>
   <circle cx="30" cy="314" r="6" fill="#3572A5"/>
   <text x="46" y="319" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600" fill="#212121">Python</text>
-  <text x="475" y="319" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">6.5%</text>
+  <text x="475" y="319" font-family="Segoe UI,sans-serif" font-size="12" fill="#888" text-anchor="end">6.6%</text>
   <rect x="46" y="324" width="26" height="4" fill="#3572A5" rx="2" opacity="0.35"/>
 </svg>
