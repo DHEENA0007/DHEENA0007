@@ -1,69 +1,66 @@
-<div align="left">
+# Dheena Dhayalan S
 
-# Dheenadhayalan
-
-**Full Stack Engineer** · Tamil Nadu, India
+**Full Stack & Mobile Systems Engineer** · Tamil Nadu, India
 
 [![GitHub Followers](https://img.shields.io/github/followers/DHEENA0007?style=flat-square&color=111111&label=Followers&logo=github)](https://github.com/DHEENA0007?tab=followers)
-![Focus](https://img.shields.io/badge/Focus-Production%20Systems-FF5722?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-111111?style=flat-square)
-
-</div>
+![Public Repositories](https://img.shields.io/badge/Public%20Repositories-54-111111?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Full%20Stack%20%26%20Systems-FF5722?style=flat-square)
 
 ---
 
-Full-stack software engineer focused on designing, building, and shipping production web, mobile, and backend systems. Over 50 applications delivered across 10+ commercial and operational domains, with end-to-end ownership from database architecture to mobile deployment.
+Software engineer building production web platforms, cross-platform mobile applications, and developer tooling. Across 54 public repositories, my work spans multi-language schema compilation, multi-vendor commerce systems, GST-compliant billing, enterprise BPM workflows, and application security.
 
 ---
 
-## Current Focus: Multicommerce Platform
+## Flagship Engineering Work
 
-A unified multi-vertical commerce platform supporting Food Delivery, E-Commerce, and On-Demand Services under a single backend architecture.
+### [TypeBridge](https://github.com/DHEENA0007/typebridge) — Universal Schema Compiler
+A zero-overhead schema compiler designed to synchronize type definitions across **TypeScript, Python, Rust, Go, and JSON Schema** from a single source of truth, eliminating cross-service contract drift in polyglot architectures.
 
-| Layer | Technology | Scope |
-| :--- | :--- | :--- |
-| **Backend** | Python, Django, DRF, Celery, Redis | Core APIs, asynchronous task queues, order orchestration |
-| **Mobile** | React Native, Expo | Three dedicated apps: Customer, Vendor, and Delivery Partner |
-| **Admin** | React, Tailwind CSS | Operations dashboard, vendor management, analytics |
-| **Status** | Active Development | Core platform architecture and multi-app integration |
-
----
-
-## Technical Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, Dart, PHP |
-| **Frontend & Mobile** | React, React Native, Expo, Flutter, Tailwind CSS |
-| **Backend & APIs** | Django, Django REST Framework, Node.js, Celery, REST APIs |
-| **Databases & Caching** | PostgreSQL, MySQL, Redis, Firebase |
-| **Tooling & Infrastructure** | Docker, Git, GitHub, Postman, VS Code, Figma |
+### Multicommerce Platform — Active Development
+A multi-vertical commerce platform unifying Food Delivery, E-Commerce, and On-Demand Services on a shared backend:
+- **Backend**: Python, Django, Django REST Framework, Celery, Redis
+- **Mobile**: React Native + Expo (Customer, Vendor, and Delivery Partner applications)
+- **Admin Console**: React, Tailwind CSS
 
 ---
 
-## Domain Experience
+## Selected Public Repositories
 
-| Domain | Systems Built |
-| :--- | :--- |
-| **Commerce & Retail** | Multicommerce platforms, GST billing, retail POS, inventory management |
-| **Food & Hospitality** | Food delivery hubs, hotel management, feed mill operations |
-| **Transport & Mobility** | Public transport tracking, car service booking, driving school management |
-| **Business Operations** | CRM systems, agency management, billing and invoicing |
-| **Civic & Community** | Matrimony platforms, voter management, civic service tools |
-| **AI & Computer Vision** | Personal AI assistants, camera-based vision applications |
-
----
-
-## Featured Projects
-
-| Project | Description | Stack | Status |
+| Project | Domain | Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **Multicommerce** | Unified food delivery, e-commerce, and services platform | Django, React Native | Active Development |
-| **[Friday AI](https://github.com/DHEENA0007/friday)** | Automated task and voice AI assistant | Python | Live |
-| **[MyBill](https://github.com/DHEENA0007/Mybill)** | Billing and invoice management application | JavaScript | Live |
-| **[Car Service](https://github.com/DHEENA0007/car-service)** | Vehicle maintenance and service booking mobile app | Flutter | Live |
-| **[E-Read](https://github.com/DHEENA0007/E-read)** | Mobile e-book reader application | Flutter | Live |
-| **[Transit](https://github.com/DHEENA0007/public_transport)** | Public transport tracking mobile application | Flutter | Live |
+| **TypeBridge** | Developer Tooling / Compilers | TypeScript | [DHEENA0007/typebridge](https://github.com/DHEENA0007/typebridge) |
+| **Kumari Foods** | Food Commerce Platform | TypeScript | [DHEENA0007/kumari_foods](https://github.com/DHEENA0007/kumari_foods) |
+| **GST Billing** | Tax & Invoice Management | Dart / Flutter | [DHEENA0007/GST-Billing-clg](https://github.com/DHEENA0007/GST-Billing-clg) |
+| **Retail POS** | Retail & Inventory Operations | JavaScript | [DHEENA0007/retail](https://github.com/DHEENA0007/retail) |
+| **Public Transport** | Transit Tracking Mobile App | Dart / Flutter | [DHEENA0007/public_transport](https://github.com/DHEENA0007/public_transport) |
+| **Car Service** | Vehicle Maintenance & Booking | Dart / Flutter | [DHEENA0007/car-service](https://github.com/DHEENA0007/car-service) |
+| **AI Expense** | Personal Finance Tracking | Dart / Flutter | [DHEENA0007/ai-expense](https://github.com/DHEENA0007/ai-expense) |
+| **E-Read** | Mobile E-Book Reader | Dart / Flutter | [DHEENA0007/E-read](https://github.com/DHEENA0007/E-read) |
+| **Malware Analysis** | Security & Threat Research | HTML / Security | [DHEENA0007/Malware-Analysis](https://github.com/DHEENA0007/Malware-Analysis) |
+| **Desk Cam & Vision** | Camera & Computer Vision | Python | [DHEENA0007/desk-cam](https://github.com/DHEENA0007/desk-cam) |
+
+---
+
+## Technical Capabilities
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, PHP, Python, Dart |
+| **Web & Mobile** | React, React Native (Expo), Flutter, Laravel / Blade, Tailwind CSS |
+| **Backend & APIs** | Django, Django REST Framework, Node.js, Celery, REST APIs |
+| **Data & Caching** | PostgreSQL, MySQL, Redis, Firebase |
+| **Enterprise & Tooling** | Pega BPM, Docker, Git, GitHub Actions, Postman, Figma |
+
+---
+
+## Core Engineering Domains
+
+- **Developer Tooling**: Cross-language schema compilation and contract synchronization (`typebridge`).
+- **Commerce & FinTech**: Multi-vendor marketplaces, GST billing, retail POS, and expense tracking.
+- **Mobility & Civic Systems**: Public transit tracking, vehicle service booking, voter and civic utilities.
+- **Security & Vision**: Malware analysis, phishing detection research, and Python computer vision utilities.
+- **Enterprise Workflows**: Pega-certified BPM applications (`FOOD365`, `Digital-Healthcare-Checkup`, `Self-Help-Group-Management`).
 
 ---
 
@@ -72,5 +69,5 @@ A unified multi-vertical commerce platform supporting Food Delivery, E-Commerce,
 <div align="center">
   <img src="./assets/stats.svg" alt="GitHub Statistics" />
   <br />
-  <img src="./assets/langs.svg" alt="Top Languages" />
+  <img src="./assets/langs.svg" alt="Most Used Languages" />
 </div>
