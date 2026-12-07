@@ -1,230 +1,76 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:FF5722,50:FF8A65,100:FF5722&height=280&text=DHEENA&fontSize=90&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20Tamil%20Nadu%2C%20India%20%F0%9F%87%AE%F0%9F%87%B3&descSize=18&descColor=ffccbc&descAlignY=68"/>
+<div align="left">
 
-<br/>
+# Dheenadhayalan
 
-<div align="center">
+**Full Stack Engineer** · Tamil Nadu, India
 
-[![followers](https://img.shields.io/github/followers/DHEENA0007?style=flat-square&color=FF5722&label=Followers&logo=github)](https://github.com/DHEENA0007?tab=followers)
-![Focus](https://img.shields.io/badge/Focus-Building%20Real%20Products-FF5722?style=flat-square)
-![Lives](https://img.shields.io/badge/Lives-Tamil%20Nadu%20🇮🇳-FF5722?style=flat-square)
-
-<br/><br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF5722&center=true&vCenter=true&width=700&height=50&lines=I+turn+ideas+into+real+products+🚀;Web+·+Mobile+·+Backend+—+I+do+it+all;10%2B+domains%2C+50%2B+apps+built;Currently+crafting+Multicommerce+Platform+🛒)](https://git.io/typing-svg)
-
-</div>
-
-<br/>
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## 👨‍💻 The Code Behind Me
-
-```python
-class Dheena:
-
-    name     = "Dheenadhayalan"
-    role     = "Full Stack Developer"
-    based_in = "Tamil Nadu, India 🇮🇳"
-    speaks   = ["Tamil 🗣️", "English"]
-
-    code     = ["JavaScript", "TypeScript",
-                "Python", "PHP", "Dart"]
-
-    mobile   = ["React Native + Expo",
-                "Flutter"]
-
-    backend  = ["Django + DRF",
-                "Node.js", "REST APIs"]
-
-    db       = ["PostgreSQL", "MySQL",
-                "Firebase", "Redis"]
-
-    currently = {
-        "building" : "Multicommerce Platform",
-        "stack"    : "Django + React Native",
-        "status"   : "🔨 Active"
-    }
-
-    motto = "Ship real. Solve real."
-```
-
-</td>
-<td width="50%" valign="top">
-
-## 🏗️ Domains I Build In
-
-```
-🛒 Commerce & Retail
-   └─ Multicommerce, GST Billing,
-      Retail POS, Inventory
-
-🍽️ Food & Hospitality
-   └─ Food Hub, Hotel Mgmt,
-      Feed Mill
-
-🚗 Transport & Mobility
-   └─ Driving School, Car Service,
-      Public Transport Tracker
-
-💼 Business Tools
-   └─ CRM Systems, Agency Mgmt,
-      Billing & Invoicing
-
-💑 Social & Community
-   └─ Matrimony, Voter App,
-      Civic Service
-
-🤖 AI & Vision
-   └─ Friday AI Assistant,
-      Camera Vision App
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🔨 What I'm Building Right Now
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                   🛒  MULTICOMMERCE PLATFORM                    │
-│─────────────────────────────────────────────────────────────────│
-│                                                                 │
-│    🍽️ Food Delivery   🛍️ Ecommerce   🔧 Services               │
-│                                                                 │
-│    Backend  ──►  Python Django + DRF + Celery + Redis           │
-│    Mobile   ──►  React Native + Expo (3 separate apps)          │
-│    Admin    ──►  React + Tailwind CSS                           │
-│                                                                 │
-│    Vendor App · Delivery Partner App · Customer App             │
-│                                                                 │
-│    Status: 🔨 Active Development                                │
-└─────────────────────────────────────────────────────────────────┘
-```
+[![GitHub Followers](https://img.shields.io/github/followers/DHEENA0007?style=flat-square&color=111111&label=Followers&logo=github)](https://github.com/DHEENA0007?tab=followers)
+![Focus](https://img.shields.io/badge/Focus-Production%20Systems-FF5722?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-111111?style=flat-square)
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=js,ts,python,php,dart&theme=light" />
-
-### Mobile & Frontend
-<img src="https://skillicons.dev/icons?i=react,flutter,expo&theme=light" />
-
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=django,nodejs,postgres,mysql,firebase,redis&theme=light" />
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,docker&theme=light" />
-
-</div>
+Full-stack software engineer focused on designing, building, and shipping production web, mobile, and backend systems. Over 50 applications delivered across 10+ commercial and operational domains, with end-to-end ownership from database architecture to mobile deployment.
 
 ---
 
-## 📌 Featured Projects
+## Current Focus: Multicommerce Platform
 
-<div align="center">
+A unified multi-vertical commerce platform supporting Food Delivery, E-Commerce, and On-Demand Services under a single backend architecture.
 
-<table>
-<tr>
-<td align="center" width="33%">
-  <h3>🛒 Multicommerce</h3>
-  <p>Food · Ecom · Services on one platform</p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-🔨 Building-FF5722?style=flat-square"/>
-</td>
-<td align="center" width="33%">
-  <h3>🤖 <a href="https://github.com/DHEENA0007/friday">Friday AI</a></h3>
-  <p>Tony Stark inspired AI assistant</p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-✅ Live-2E7D32?style=flat-square"/>
-</td>
-<td align="center" width="33%">
-  <h3>🧾 <a href="https://github.com/DHEENA0007/Mybill">MyBill</a></h3>
-  <p>Billing & invoice management app</p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-✅ Live-2E7D32?style=flat-square"/>
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-  <h3>🚗 <a href="https://github.com/DHEENA0007/car-service">Car Service</a></h3>
-  <p>Car service booking mobile app</p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-✅ Live-2E7D32?style=flat-square"/>
-</td>
-<td align="center" width="33%">
-  <h3>📚 <a href="https://github.com/DHEENA0007/E-read">E-Read</a></h3>
-  <p>Mobile e-book reader application</p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-✅ Live-2E7D32?style=flat-square"/>
-</td>
-<td align="center" width="33%">
-  <h3>🚌 <a href="https://github.com/DHEENA0007/public_transport">Transit</a></h3>
-  <p>Public transport tracker app</p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Status-✅ Live-2E7D32?style=flat-square"/>
-</td>
-</tr>
-</table>
-
-</div>
+| Layer | Technology | Scope |
+| :--- | :--- | :--- |
+| **Backend** | Python, Django, DRF, Celery, Redis | Core APIs, asynchronous task queues, order orchestration |
+| **Mobile** | React Native, Expo | Three dedicated apps: Customer, Vendor, and Delivery Partner |
+| **Admin** | React, Tailwind CSS | Operations dashboard, vendor management, analytics |
+| **Status** | Active Development | Core platform architecture and multi-app integration |
 
 ---
 
-## 📊 GitHub Stats
+## Technical Stack
 
-<div align="center">
-
-<img src="./assets/stats.svg" />
-
-<br/>
-
-<img src="./assets/langs.svg" />
-
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Python, Dart, PHP |
+| **Frontend & Mobile** | React, React Native, Expo, Flutter, Tailwind CSS |
+| **Backend & APIs** | Django, Django REST Framework, Node.js, Celery, REST APIs |
+| **Databases & Caching** | PostgreSQL, MySQL, Redis, Firebase |
+| **Tooling & Infrastructure** | Docker, Git, GitHub, Postman, VS Code, Figma |
 
 ---
 
-## 🐍 Snake Eating My Contributions
+## Domain Experience
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DHEENA0007/DHEENA0007/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DHEENA0007/DHEENA0007/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/DHEENA0007/DHEENA0007/output/github-contribution-grid-snake.svg" />
-</picture>
-</div>
+| Domain | Systems Built |
+| :--- | :--- |
+| **Commerce & Retail** | Multicommerce platforms, GST billing, retail POS, inventory management |
+| **Food & Hospitality** | Food delivery hubs, hotel management, feed mill operations |
+| **Transport & Mobility** | Public transport tracking, car service booking, driving school management |
+| **Business Operations** | CRM systems, agency management, billing and invoicing |
+| **Civic & Community** | Matrimony platforms, voter management, civic service tools |
+| **AI & Computer Vision** | Personal AI assistants, camera-based vision applications |
 
 ---
 
+## Featured Projects
+
+| Project | Description | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **Multicommerce** | Unified food delivery, e-commerce, and services platform | Django, React Native | Active Development |
+| **[Friday AI](https://github.com/DHEENA0007/friday)** | Automated task and voice AI assistant | Python | Live |
+| **[MyBill](https://github.com/DHEENA0007/Mybill)** | Billing and invoice management application | JavaScript | Live |
+| **[Car Service](https://github.com/DHEENA0007/car-service)** | Vehicle maintenance and service booking mobile app | Flutter | Live |
+| **[E-Read](https://github.com/DHEENA0007/E-read)** | Mobile e-book reader application | Flutter | Live |
+| **[Transit](https://github.com/DHEENA0007/public_transport)** | Public transport tracking mobile application | Flutter | Live |
+
+---
+
+## GitHub Activity
+
 <div align="center">
-
-### 💬 *"I don't build demos. I build products."*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A65,100:FF5722&height=130&section=footer&text=Let's+Build+Something+Real&fontSize=20&fontColor=ffffff&fontAlignY=70&animation=fadeIn"/>
-
+  <img src="./assets/stats.svg" alt="GitHub Statistics" />
+  <br />
+  <img src="./assets/langs.svg" alt="Top Languages" />
 </div>
